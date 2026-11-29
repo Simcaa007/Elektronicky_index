@@ -1,3 +1,2 @@
 0|novak|31|15|20|D
 1|karmazin|0|0|0|F
-2|nevim|0|0|0|F
