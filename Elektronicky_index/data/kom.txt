@@ -1,2 +1,2 @@
-0|Novak|17|13|0
-1|Dobry|10|7|0
+1|novotny|0|0|0|F
+2|prokop|20|0|0|F

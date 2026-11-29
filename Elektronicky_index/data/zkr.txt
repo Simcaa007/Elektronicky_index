@@ -1,2 +1,3 @@
-0|Novak|5|5|0
-1|Dobry|0|6|0
+0|novak|31|15|20|D
+1|karmazin|0|0|0|F
+2|nevim|0|0|0|F
